@@ -1,0 +1,8 @@
+.DS_Store
+*.o
+*.out
+*.exe
+*.dSYM/
+__pycache__/
+*.pyc
+dance_comp
