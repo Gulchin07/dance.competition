@@ -81,6 +81,7 @@ check_fails() {
 
 # Normal case: the calculation must be right.
 check "2 10"   "2 ^ 10 = 1024"
+check "10 2"   "10 ^ 2 = 100"
 
 # Edge cases: unusual but valid inputs.
 check "5 0"    "5 ^ 0 = 1"        # anything to the power 0 is 1
