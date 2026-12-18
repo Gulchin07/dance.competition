@@ -62,6 +62,8 @@ check "2 ^ 10"                "/calculate?base=2&exponent=10"   "2 ^ 10 = 1024"
 # and an exponent of 0.5 is the same as the square root.
 check "5 ^ 0"                 "/calculate?base=5&exponent=0"    "5 ^ 0 = 1"
 check "square root of 9"      "/calculate?base=9&exponent=0.5"  "9 ^ 0.5 = 3"
+check "3 ^ 4"                 "/calculate?base=3&exponent=4"    "3 ^ 4 = 81"
+
 
 # Error cases: a good program must say NO to bad input.
 # The website answers with JSON. "ok": false means "this did not work".
